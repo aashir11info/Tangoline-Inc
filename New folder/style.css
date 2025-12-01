@@ -1,0 +1,1596 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=Rajdhani:wght@400;500;700&family=Exo+2:wght@300;500;700&display=swap');
+
+html, body {
+  font-family: 'Rajdhani', sans-serif;
+  background: radial-gradient(circle at top, #050007, #0b0018 60%, #000);
+  animation: bgPulse 12s infinite alternate;
+  color: #e6e6e6;
+  margin: 0;
+  padding: 0;
+}
+
+@keyframes bgPulse {
+  0% { background-color: #050007; }
+  100% { background-color: #0b0018; }
+}
+/* DROPDOWN MENU STYLING */
+.navbar .dropdown-menu {
+  background: #000;
+  border: 1px solid #0ff;
+  border-radius: 8px;
+  padding: 10px 0;
+  box-shadow: 0 0 15px #0ff;
+}
+
+.navbar .dropdown-menu .dropdown-item {
+  color: #0ff;
+  padding: 10px 20px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+/* Hover Effect */
+.navbar .dropdown-menu .dropdown-item:hover {
+  background: rgba(0, 255, 255, 0.2);
+  color: white;
+  padding-left: 25px;
+  box-shadow: inset 0 0 10px #0ff;
+}
+
+
+
+
+.section-title {
+  font-weight: 700;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 2rem;
+  text-align: center;
+  background: linear-gradient(90deg, #ff007a, #00d9ff, #00ffb3);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: 2px;
+}
+
+.hero-banner img,
+.playstation-banner img,
+.playstation-go img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 2px;
+  transition: transform .4s ease, box-shadow .4s ease;
+}
+
+.playstation-go img:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 0 25px #00c8ffdd;
+}
+
+.carousel .carousel-item img {
+  height: 600px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.carousel-caption {
+  background: rgba(0,0,0,0.55);
+  padding: 1.3rem;
+  border-radius: 10px;
+  backdrop-filter: blur(6px);
+  animation: fadeInUp 1s ease-out;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.game-card,
+.console-card,
+.card {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(0, 255, 255, 0.15);
+  backdrop-filter: blur(6px);
+  border-radius: 12px;
+  padding: 0;
+  transition: transform .2s ease, box-shadow .3s ease, border .3s ease;
+}
+
+.game-card:hover,
+.console-card:hover,
+.card:hover {
+  transform: translateY(-6px); /* Reduced the hover translation to make it smoother */
+  border-color: #00eaff;
+  box-shadow: 0 0 25px #00eaffaa, 0 0 45px #ff007acc;
+}
+
+.game-card img,
+.console-card img {
+  height: 230px;
+  object-fit: cover;
+  width: 100%;
+  border-radius: 12px 12px 0 0;
+}
+
+.game-card .card-body,
+.console-card .card-body {
+  padding: 1rem;
+  text-align: center;
+}
+
+
+.game-card .card-title,
+.console-card .card-title {
+  font-family: 'Exo 2', sans-serif;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 1.4rem; /* Increased font size for better visibility */
+  letter-spacing: 1px;
+  margin-bottom: .5rem;
+  text-shadow: 0 0 8px #00eaff, 0 0 16px #00c8ff, 0 0 24px #ff007a; /* Stronger glow effect */
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.card-text {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 1rem;
+  color: #d5d5d5;
+}
+
+.trailer .ratio {
+  max-height: 600px;
+}
+
+.trailer iframe {
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+  border: 2px solid #00eaff88;
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, #ff007a, #00cfff);
+  border: none;
+  color: #fff;
+  font-family: 'Exo 2', sans-serif;
+  transition: .3s;
+}
+
+.btn-primary:hover {
+  filter: brightness(1.2);
+}
+
+.btn-outline-primary {
+  border: 2px solid #00eaff;
+  color: #00eaff;
+  font-family: 'Exo 2', sans-serif;
+  transition: .3s;
+}
+
+.btn-outline-primary:hover {
+  background: #00eaff;
+  color: #000;
+}
+
+.game-card:active {
+  transform: scale(.97);
+  box-shadow: 0 0 35px #00eaffff;
+}
+
+footer {
+  background: rgba(255,255,255,0.05);
+  color: #cccccc;
+  padding: 2rem 0;
+  backdrop-filter: blur(4px);
+}
+
+.glitch {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 3.5rem;
+  position: relative;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  background: linear-gradient(90deg, #ff004c, #ff00c8, #00eaff, #00ff9d);
+  background-size: 300% 300%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: colorShift 6s infinite linear, flicker 2s infinite;
+}
+
+.glitch::before,
+.glitch::after {
+  content: attr(data-text);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
+
+.glitch::before {
+  left: 2px;
+  text-shadow: -2px 0 #ff004c;
+  animation: glitch-anim 2s infinite linear alternate-reverse;
+}
+
+.glitch::after {
+  left: -2px;
+  text-shadow: -2px 0 #00eaff;
+  animation: glitch-anim2 2s infinite linear alternate-reverse;
+}
+
+@keyframes colorShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes glitch-anim {
+  0% { clip: rect(42px, 9999px, 44px, 0); }
+  5% { clip: rect(12px, 9999px, 14px, 0); }
+  10% { clip: rect(52px, 9999px, 54px, 0); }
+  15% { clip: rect(22px, 9999px, 24px, 0); }
+  20% { clip: rect(82px, 9999px, 84px, 0); }
+  25% { clip: rect(32px, 9999px, 34px, 0); }
+  30%, 100% { clip: rect(0, 9999px, 0, 0); }
+}
+
+@keyframes glitch-anim2 {
+  0% { clip: rect(12px, 9999px, 14px, 0); }
+  5% { clip: rect(42px, 9999px, 44px, 0); }
+  10% { clip: rect(22px, 9999px, 24px, 0); }
+  15% { clip: rect(52px, 9999px, 54px, 0); }
+  20% { clip: rect(32px, 9999px, 34px, 0); }
+  25%, 100% { clip: rect(0, 9999px, 0, 0); }
+}
+/* ---- OPTIMIZED BUY PAGE STYLING (NO LAG) ---- */
+
+.buy-form {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid #00eaff55;
+  border-radius: 10px;
+  max-width: 650px;
+  padding: 20px;
+  color: #fff;
+}
+/* FIX TEXT VISIBILITY */
+p, small, label, span, .text-muted {
+  color: #dcdcdc !important;
+}
+
+/* Restore heading visibility + glow */
+h1, h2, h3, h4, h5, h6 {
+  color: #ffffff !important;
+  text-shadow: 0 0 8px #00eaff88;
+}
+
+/* Restore glitch animation */
+.glitch {
+  animation: colorShift 6s infinite linear, flicker 2s infinite !important;
+}
+
+/* Fix input text visibility */
+input, textarea, .form-control {
+  color: white !important;
+  background: rgba(255,255,255,0.08) !important;
+}
+
+/* Labels */
+.buy-form .form-label {
+  color: #00eaff;
+  font-weight: 600;
+}
+
+/* ALL input fields */
+.buy-form input,
+.buy-form textarea {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid #00eaff55;
+  color: #ffffff !important;     /* <<< FIXES TEXT NOT SHOWING */
+  box-shadow: none;              /* <<< Removes lag */
+}
+
+.buy-form input::placeholder,
+.buy-form textarea::placeholder {
+  color: #bbbbbb;
+}
+
+/* Focus effect — very light, NO LAG */
+.buy-form input:focus,
+.buy-form textarea:focus {
+  border-color: #00eaff;
+  outline: none;
+}
+
+/* Dropdown menu — simplified (no blur, no heavy shadows) */
+.dropdown-menu {
+  background: #0f0f0f;
+  border: 1px solid #00eaff55;
+}
+
+.dropdown-menu .form-check-label {
+  color: #e6e6e6;
+}
+
+.dropdown-menu .form-check-label:hover {
+  color: #00eaff;
+}
+
+/* Buttons */
+.btn-primary {
+  background: #00cfff;
+  border: none;
+  color: #000;
+  font-weight: 600;
+}
+
+.btn-primary:hover {
+  background: #00eaff;
+}
+
+.btn-outline-primary {
+  border-color: #00eaff;
+  color: #00eaff;
+}
+
+.btn-outline-primary:hover {
+  background: #00eaff;
+  color: #000;
+}
+
+/* Success box — lightweight */
+#successBox {
+  background: rgba(0, 255, 160, 0.15);
+  border: 1px solid #00ffb3;
+  padding: 15px;
+  border-radius: 10px;
+  color: #00ffb3;
+}
+
+
+/* Fix for entered text not showing */
+input,
+textarea,
+.form-control {
+  color: #ffffff !important;       /* Makes typed text visible */
+  background: rgba(255,255,255,0.08) !important;
+}
+
+input:focus,
+textarea:focus {
+  color: #ffffff !important;
+  background: rgba(255,255,255,0.12) !important;
+}
+/* ---------------------------
+   FIX FOR COMPARISON PAGE
+   --------------------------- */
+
+/* Text visibility */
+body, p, small, span, label, .card-text, .text-muted, .lead {
+    color: #e6e6e6 !important;
+}
+
+/* Headings – neon glowing style */
+h1, h2, h3, h4, h5 {
+    color: #00eaff !important;
+    text-shadow: 0 0 8px #00eaffaa;
+    font-family: 'Orbitron', sans-serif;
+}
+
+/* Make all section headings glitch-ready */
+h1, h2 {
+    position: relative;
+    background: linear-gradient(90deg, #ff007a, #00eaff, #00ff9d);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: colorShift 6s infinite linear;
+}
+
+/* Restore glitch effect (lightweight version, no lag) */
+@keyframes colorShift {
+    0% { filter: hue-rotate(0deg); }
+    100% { filter: hue-rotate(360deg); }
+}
+
+/* Cards – neon look */
+.card {
+    background: rgba(255, 255, 255, 0.05) !important;
+    border: 1px solid #00eaff55 !important;
+    color: white !important;
+    border-radius: 12px;
+}
+
+/* Card images */
+.card img {
+    border-radius: 12px 12px 0 0;
+}
+
+/* Card titles */
+.card-title {
+    color: #ffffff !important;
+    font-weight: 700;
+    text-shadow: 0 0 10px #00eaffaa;
+}
+
+/* Rating stars */
+.text-warning {
+    color: #ffdd55 !important;
+}
+
+/* Progress bars neon */
+.progress-bar.bg-primary {
+    background-color: #00c8ff !important;
+}
+
+.progress-bar.bg-success {
+    background-color: #00ff9d !important;
+}
+
+.progress-bar.bg-warning {
+    background-color: #ffaa00 !important;
+}
+.card:hover {
+    transform: scale(1.1);
+}
+
+/* Buttons fix */
+.btn-outline-primary {
+    border-color: #00eaff !important;
+    color: #00eaff !important;
+}
+
+.btn-outline-primary:hover {
+    background: #00eaff !important;
+    color: #000 !important;
+}
+
+.btn-success {
+    background: linear-gradient(90deg, #00ff9d, #00c8ff);
+    border: none;
+}
+
+.btn-success:hover {
+    filter: brightness(1.2);
+}
+
+/* Center text and fix spacing */
+.text-center p.lead {
+    color: #e6e6e6;
+}
+.card {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.card:hover {
+    transform: scale(1.03); /* small zoom */
+}
+.text-center.text-primary {
+    font-size: 1.6rem !important;   /* Bigger */
+    font-weight: 800 !important;    /* Thicker */
+    color: #00eaff !important;      /* Neon color */
+    text-shadow: 0 0 10px #00eaffaa; /* Glow */
+    margin-bottom: 15px !important;
+}
+/* Make Navbar Sticky */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000; /* Keeps the navbar on top of other content */
+  background-color: rgba(0, 0, 0, 1); /* No transparency while scrolling */
+  padding: 15px;
+  border-bottom: 2px solid #ff00d4;
+  box-shadow: 0 0 15px #ff00d4;
+}
+
+/* Navbar Brand Styling */
+.navbar-brand {
+  font-family: 'Roboto', sans-serif;
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.navbar-brand.glitch {
+  position: relative;
+  animation: glitch 1s infinite;
+}
+
+@keyframes glitch {
+  0% {
+    text-shadow: 2px 0px 0px rgba(255, 0, 212, 0.7);
+  }
+  25% {
+    text-shadow: -2px 0px 0px rgba(0, 234, 255, 0.7);
+  }
+  50% {
+    text-shadow: 2px 0px 0px rgba(0, 234, 255, 0.7);
+  }
+  75% {
+    text-shadow: -2px 0px 0px rgba(255, 0, 212, 0.7);
+  }
+  100% {
+    text-shadow: 2px 0px 0px rgba(255, 0, 212, 0.7);
+  }
+}
+
+/* Navbar Link Styling */
+/* Neon Navigation Bar Styles */
+/* DROPDOWN TOGGLE (ACCESSORIES) HOVER */
+.navbar .nav-link.dropdown-toggle {
+  color: #0ff !important;
+  transition: 0.3s;
+}
+
+.navbar .nav-link.dropdown-toggle:hover {
+  text-shadow: 0 0 10px #0ff;
+}
+.nav-link {
+  color: #ffffff;
+  padding: 20px; /* Increased padding for larger clickable area */
+  font-size: 1px; /* Increased font size for larger text */
+  margin-left: 10px; /* Increased space between links */
+  text-decoration: none;
+}
+
+.neon-link:hover {
+  color: #00eaff;
+  text-shadow: 0 0 15px #00eaff; /* Enhanced neon glow effect on hover */
+}
+
+/* Responsive Behavior for Small Screens */
+@media (max-width: 992px) {
+  .navbar-collapse {
+    background-color: rgba(0, 0, 0, 0.9); /* Dark background without transparency */
+    border-top: 1px solid #ff00d4;
+  }
+
+  .nav-link {
+    font-size: 1rem; /* Adjust font size for smaller screens */
+    padding: 1px; /* Adjust padding for smaller screens */
+    margin-left: 15px; /* Adjust margin for smaller screens */
+  }
+}
+.navbar .nav-link.neon-link {
+    font-size: 1.4rem; /* smaller text */
+    margin-left: 6px;
+}
+
+.navbar-brand{
+  font-size: 50px;
+}
+.subtitle {
+    font-family: 'Exo 2', sans-serif;
+    font-size: 1.2rem;
+    color: #cccccc;
+    margin-top: 1rem;
+    letter-spacing: 1px;
+    max-width: 600px;
+    line-height: 1.6;
+}
+
+.subtitle span {
+    color: #ff004c;
+    font-weight: 700;
+}
+
+/* Line Effect */
+.line {
+    width: 120px;
+    height: 4px;
+    background: linear-gradient(90deg, #ff004c, #00eaff);
+    margin: 1rem auto;
+    border-radius: 4px;
+    box-shadow: 0 0 10px #00eaff, 0 0 20px #ff004c;
+}
+
+/* Section Styling */
+
+
+.section-title {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: #ff004c;
+}
+
+.about-page, .reviews, .excellence {
+    background: rgba(0, 0, 0, 0.6); /* Semi-transparent background for contrast */
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
+}
+
+.about-page .section-title,
+.reviews .section-title {
+    color: #ff004c;
+}
+
+/* About Section Styles */
+.about-box {
+    padding: 2rem;
+    background-color: rgba(0, 0, 0, 0.7);
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
+}
+
+.about-intro {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #cccccc;
+}
+
+/* Mission & Vision Styles */
+.about-mission, .about-vision {
+    margin-bottom: 1.5rem;
+}
+
+.about-mission h2, .about-vision h2 {
+    font-size: 1.8rem;
+    color: #ff004c;
+}
+
+/* Review Section Styles */
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.review-card {
+    background: rgba(0, 0, 0, 0.7);
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 255, 255, 0.5);
+}
+
+.stars {
+    font-size: 1.5rem;
+    color: #ff004c;
+}
+
+.review-card p {
+    font-size: 1rem;
+    color: #cccccc;
+    margin-top: 0.5rem;
+}
+
+.review-card span {
+    font-weight: bold;
+    color: #ff004c;
+    display: block;
+    margin-top: 0.5rem;
+}
+
+/* Excellence Section Styles */
+.excellence {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 2rem;
+    border-radius: 10px;
+    margin-top: 2rem;
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
+}
+
+.excellence h2 {
+    font-size: 2rem;
+    color: #00eaff;
+}
+
+
+
+    .review-card {
+        padding: 1rem;
+    }
+
+    .nav-link {
+  color: #ffffff;
+  padding: 20px; /* Increased padding for larger clickable area */
+  font-size: 1.5rem; /* Increased font size for larger text */
+  margin-left: 20px; /* Increased space between links */
+  text-decoration: none;
+}
+.section-title {
+    text-align: center; /* This centers the text horizontally */
+  }
+  .glitch {
+  text-align: center; /* Center the text inside the h1 */
+}
+.excellence{
+  text-align: center;
+}
+.line {
+    width: 160px;
+    height: 4px;
+    background: linear-gradient(90deg, #ff004c, #00eaff);
+    margin: 1rem auto;
+    border-radius: 4px;
+    box-shadow: 0 0 15px #00eaff, 0 0 20px #ff004c;
+}
+
+/* ---------- FORM DESIGN ---------- */
+.glass-card {
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 15px;
+    border: 1px solid rgba(0, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.15);
+}
+
+.neon-label {
+    color: #00eaff;
+    font-weight: bold;
+}
+
+.neon-input {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(0, 255, 255, 0.2);
+    color: #fff;
+}
+
+.neon-input:focus {
+    border-color: #00eaff;
+    box-shadow: 0 0 12px #00eaff;
+    outline: none;
+}
+
+/* ---------- BUTTON ---------- */
+.neon-btn {
+    background: linear-gradient(90deg, #ff004c, #00eaff);
+    border: none;
+    color: #fff;
+    font-weight: bold;
+    transition: 0.3s;
+    box-shadow: 0 0 10px #ff004c;
+}
+
+.neon-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 18px #00eaff;
+}
+
+/* ---------- SOCIAL LINKS ---------- */
+.neon-hover {
+    color: #fff;
+    transition: 0.3s;
+}
+
+.neon-hover:hover {
+    color: #00eaff;
+    text-shadow: 0 0 10px #00eaff;
+}
+
+/* ---------- TEXT GLOW ---------- */
+.text-glow {
+    color: #ff00c8;
+    text-shadow: 0 0 10px #ff00c8;
+}
+
+/* ---------- FOOTER ---------- */
+.footer {
+    text-align: center;
+    margin-top: 60px;
+    padding: 20px;
+    font-size: 0.9rem;
+    color: #888;
+}
+.email-box {
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 15px;
+}
+
+.email-inner {
+    padding: 12px 25px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(0, 255, 255, 0.4);
+    border-radius: 8px;
+    font-size: 1.1rem;
+    color: #00eaff;
+    font-weight: bold;
+    box-shadow: 0 0 12px #00eaff50;
+    transition: 0.3s ease;
+}
+
+.email-inner:hover {
+    transform: scale(1.05);
+    background: rgba(0, 255, 255, 0.12);
+    box-shadow: 0 0 18px #00eaff;
+    color: #ffffff;
+}
+.shop-title {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 3rem;
+}
+
+/* FOOTER */
+.footer {
+  padding: 40px;
+  margin-top: 80px;
+  background: rgba(10,0,20,0.5);
+  border-top: 2px solid #ff00d4;
+  box-shadow: 0 0 20px #ff00d4;
+}
+
+/* Flex Row */
+.footer-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+/* Left & Right sections */
+.footer-left, 
+.footer-right {
+  width: 45%;
+  text-align: left;
+}
+
+.footer-right {
+  text-align: right;
+}
+
+/* Icons */
+.footer .icons i {
+  margin: 10px;
+  font-size: 1.6rem;
+  cursor: pointer;
+}
+
+.footer .icons i:hover {
+  color: #00eaff;
+  text-shadow: 0 0 10px #00eaff;
+}
+/* TEXT */
+.sub-text {
+  font-size: 1.1rem;
+  color: #ccc;
+  max-width: 700px;
+  margin: auto;
+}
+
+
+
+
+/* CARDS */
+.neon-card {
+  background: rgba(0,0,0,0.6);
+  padding: 30px;
+  text-align: center;
+  border: 2px solid #00eaff;
+  border-radius: 10px;
+  box-shadow: 0 0 15px #00eaff;
+  transition: 0.3s;
+}
+
+.neon-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px #ff009d;
+}
+
+/* RIGHT SIDE IMAGE */
+.neon-border {
+  border: 3px solid #00eaff;
+  border-radius: 12px;
+  box-shadow: 0 0 15px #00eaff;
+}
+.card-img-wrap img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  border: 2px solid #00eaff;
+  box-shadow: 0 0 15px #00eaff;
+}
+
+.card-img-wrap:hover img {
+  box-shadow: 0 0 30px #ff00e1;
+  transform: scale(1.03);
+  transition: 0.3s;
+}
+/* ------------------ FOOTER ------------------ */
+
+.footer {
+  background: #0d0d14;
+  padding: 60px 20px 20px;
+  border-top: 2px solid #7f00ff;
+  color: #d9d9d9;
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+  max-width: 1300px;
+  margin: auto;
+}
+
+/* COLUMNS */
+.footer-box {
+  flex: 1 1 250px;
+  min-width: 250px;
+}
+
+.footer-box h3,
+.footer-box h4 {
+  color: #fff;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+/* TEXT */
+.footer-text {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #b7b7b7;
+  margin-bottom: 10px;
+}
+
+/* LINKS */
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin: 6px 0;
+}
+
+.footer-links a {
+  text-decoration: none;
+  font-size: 15px;
+  color: #b7b7b7;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: #bf00ff;
+  text-shadow: 0 0 10px #7f00ff;
+}
+
+/* ICONS */
+.footer-icons i {
+  font-size: 26px;
+  margin-right: 15px;
+  color: #7f00ff;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.footer-icons i:hover {
+  color: #bf00ff;
+  transform: scale(1.2);
+}
+
+/* BOTTOM BAR */
+.footer-bottom {
+  text-align: center;
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #2b2b38;
+  color: #a1a1a1;
+  font-size: 14px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .footer-container {
+    text-align: center;
+    justify-content: center;
+  }
+}
+.video-banner {
+  position: relative;
+  width: 100vw;      /* Full viewport width */
+  height: 100vh;     /* Full viewport height */
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+.video-banner-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: auto;
+  height: 100vh;
+  min-width: 100vw;
+  min-height: 100vh;
+  transform: translate(-50%, -50%);
+  object-fit: cover;
+  z-index: 1;
+  display: block;
+}
+
+.video-title, .video-text {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  color: white;
+  text-align: center;
+  width: 90%;
+  max-width: 900px;
+}
+
+.video-title {
+  top: 20px;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 3rem;
+  text-shadow: 0 0 15px #00eaff;
+}
+
+.video-text {
+  bottom: 40px;
+  font-size: 1.3rem;
+  text-shadow: 0 0 10px #000;
+}
+
+
+
+
+
+
+
+
+/* Paragraphs */
+p {
+  color: #ccc !important;
+}
+/* -------------------- HERO CAROUSEL -------------------- */
+.carousel-inner img {
+  border-radius: 15px;
+  box-shadow: 0 0 30px #00eaff, 0 0 40px #ff004c;
+}
+
+/* Optional: Adjust carousel indicators */
+.carousel-indicators button {
+  background-color: #0ff; /* Cyan indicator dots */
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+}
+
+.carousel-indicators .active {
+  background-color: #ff00c8; /* Active dot color */
+  transform: scale(1.3); /* Slightly larger active dot */
+}
+
+.paragraph989 {
+  color: white;
+  font-size: 22px;
+  font-weight: 500;
+  text-align: center;
+  margin-top: 20px;
+  line-height: 1.5;
+  text-shadow: 0 0 10px #00aaff;
+}
+
+/* Section Background & Spacing */
+.discover-section {
+ 
+  background: #0c0f17;
+  border-radius: 15px;
+}
+
+/* Title Styling */
+.discover-title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 30px;
+  text-shadow: 0 0 10px #4dabff;
+}
+
+/* Description Text */
+.discover-text {
+  font-size: 18px;
+  color: #d7e2ff;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* Buttons */
+.discover-btn-primary {
+  background: #007bff;
+  border: none;
+  transition: 0.3s;
+}
+
+.discover-btn-primary:hover {
+  background: #00aaff;
+  transform: translateY(-3px);
+}
+
+.discover-btn-secondary {
+  background: #1f1f1f;
+  color: white;
+  margin-left: 10px;
+  border: 1px solid #555;
+  transition: 0.3s;
+}
+
+.discover-btn-secondary:hover {
+  background: #333;
+  transform: translateY(-3px);
+}
+
+/* Image (No Hover) */
+.discover-image {
+  border-radius: 10px;
+}
+.center-buttons {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.center-buttons a {
+  margin: 0 10px;
+}
+/* PS4 PAGE HOPE */
+feature-cardy-ps4.neon-card {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(0, 255, 255, 0.15);
+  backdrop-filter: blur(6px);
+  border-radius: 12px;
+  padding: 1rem;  /* padding inside the card */
+  transition: transform 0.2s ease, box-shadow 0.3s ease, border 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  color: #a51e1e;
+}
+
+
+/* IMAGE FIX */
+.feature-cardy-ps4.neon-card img.icony {
+  width: 100%;        /* full width of card */
+  height: auto;       /* maintain aspect ratio */
+  display: block;     /* remove inline spacing */
+  border-radius: 12px 12px 0 0;
+  object-fit: contain; /* ensures full image fits */
+  margin-bottom: 1rem; /* optional spacing below image */
+}
+.clickable-banner-ps4 {
+  width: 100%;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+.clickable-banner-ps4 a {
+  display: block;
+}
+
+.clicky-img-ps4 {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+  transition: 0.6s;
+}
+
+.clicky-img-ps4:hover {
+  box-shadow: 0 0 30px #007bff;
+}
+.vidyosection-ps5 {
+  position: relative;
+  background: #001f5b;
+  color: #fff;
+   margin-top: 0;
+  padding-top: 0;
+}
+.vidyosection-ps5 .container {
+  padding-top: 0;
+  margin-top: 0;
+}
+
+.vidyosection-ps5 video {
+  display: block;
+  width: 100%;
+  margin-top: 0;
+}
+.hero-img-glow {
+  width: 100%;
+  transition: 0.6s;
+}
+.hero-img-glow:hover {
+  box-shadow: 0 0 25px #00aaff;
+}
+
+.video-overlay-content {
+  position: absolute;
+  bottom: 30px; 
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  display: flex; 
+  justify-content: center;
+  text-align: center;
+  pointer-events: none;
+}
+@media (max-width: 767px) {
+  .feature-cardy-ps4 {
+    margin-bottom: 20px;
+  }
+}
+@media (max-width: 991px) {
+  .ps4video {
+    width: 100%;
+    height: auto;
+  }
+}
+@media (max-width: 768px) {
+  #gameSlider img {
+    width: 100%;
+    height: auto;
+  }
+}
+@media (max-width: 576px) {
+  .ps4-font {
+    font-size: 1.5rem;
+  }
+  .paragraph989 {
+    font-size: 0.9rem;
+  }
+}
+@media (max-width: 767px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .footer-box {
+    margin-bottom: 20px;
+    text-align: center;
+  }
+}
+/* PS5 HOPE STYLE */
+.vidyosection-ps5 {
+  position: relative;
+  background: #001f5b;
+  color: #fff;
+   margin-top: 0;
+  padding-top: 0;
+}
+.vidyosection-ps5 .container {
+  padding-top: 0;
+  margin-top: 0;
+}
+
+.vidyosection-ps5 video {
+  display: block;
+  width: 100%;
+  margin-top: 0;
+}
+.ps5video {
+  width: 100%;
+  border-radius: 10px;
+}
+.video-overlay-content .ps5-font {
+  margin-top: 1rem; 
+}
+.logo-overlay {
+ 
+  width: 40%;
+  height: 40%;
+padding-bottom: 10PX;
+}
+.zoomy-img {
+  width: 70%;
+  transition: transform 0.6s ease;
+  border-radius: 10px;
+}
+.zoomy-img:hover { transform: scale(1.08); }
+.clicky-img {
+  width: 80%;
+  border-radius: 10px;
+  transition: 0.6s;
+}
+.clicky-img:hover {
+  box-shadow: 0 0 30px #007bff;
+}
+.feature-cardy {
+  background: #090c30;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+ .feature-cardy:hover {
+    transform: scale(1.05); /* slightly bigger */
+    box-shadow: 0 10px 20px rgba(255,0,0,0.5); /* red glow shadow */}
+
+.viewlink {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 600;
+}
+.viewlink:hover { text-decoration: underline; }
+.feature-cardy-ps4.neon-card img.icony {
+  width: 100%;
+  height: auto;           /* natural scaling */
+  display: block;
+  border-radius: 12px 12px 0 0;
+  object-fit: contain;
+  margin-bottom: 1rem;
+}
+
+.gamecards-ps5 {
+  background: #0044cc;
+}
+/* Base card styling */
+.game-cardy {
+  background: #1c1c1c;          /* dark card background */
+  border-radius: 12px;           /* rounded corners */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);  /* subtle shadow */
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+/* Image inside card */
+.game-cardy img {
+  width: 100%;
+  height: 200px;                 /* fixed height, adjust as needed */
+  object-fit: cover;
+  border-radius: 12px 12px 0 0;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+/* Hover effects */
+.game-cardy:hover {
+  transform: scale(1.05);               /* card grows slightly */
+  box-shadow: 0 8px 20px rgba(255, 0, 0, 0.7); /* red glow */
+  background: #2a2a2a;                  /* slightly lighter background */
+}
+
+/* ===========================
+📌 GLOBAL RESPONSIVE BREAKPOINTS
+(No layout, no class edits)
+=========================== */
+
+/* Extra Large Screens */
+@media (max-width: 1400px) {
+    /* Add adjustments here if needed */
+}
+
+/* Laptops & Desktops */
+@media (max-width: 1200px) {
+    /* Add adjustments here if needed */
+}
+
+/* Tablets Landscape / Small Laptops */
+@media (max-width: 992px) {
+    /* Add adjustments here if needed */
+}
+
+/* Tablets Portrait / Large Phones */
+@media (max-width: 768px) {
+    /* Add adjustments here if needed */
+}
+
+/* Regular Mobile Phones */
+@media (max-width: 576px) {
+    /* Add adjustments here if needed */
+}
+
+/* Small Phones / Fold / Old Devices */
+@media (max-width: 375px) {
+    /* Add adjustments here if needed */
+}
+/* Make all card containers same height */
+.card, .game-card, .console-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* Make content inside spread correctly */
+.card-body, .card-content, .game-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+/* ===================== RESPONSIVE FIX ===================== */
+
+/* Large Tablets and smaller (992px and below) */
+@media (max-width: 992px) {
+    .navbar-brand {
+        font-size: 32px;
+    }
+    .nav-link {
+        font-size: 1.2rem;
+        padding: 10px;
+    }
+    .carousel .carousel-item img {
+        height: 380px;
+    }
+}
+
+/* Tablets and mid devices (768px and below) */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 10px;
+    }
+
+    .navbar-brand {
+        font-size: 28px;
+    }
+
+    .nav-link {
+        font-size: 1rem;
+        padding: 8px;
+    }
+
+    .game-card img,
+    .console-card img {
+        height: 180px;
+    }
+
+    .glitch {
+        font-size: 2.2rem;
+    }
+
+    .section-title {
+        font-size: 1.8rem;
+    }
+}
+
+/* Phones (576px and below) */
+@media (max-width: 576px) {
+    .navbar-brand {
+        font-size: 24px;
+    }
+
+    .glitch {
+        font-size: 1.8rem;
+    }
+
+    .nav-link {
+        font-size: 0.9rem;
+        padding: 6px;
+    }
+
+    .carousel .carousel-item img {
+        height: 250px;
+    }
+
+    .card, 
+    .game-card, 
+    .console-card {
+        margin: 0 auto;
+        width: 95%;
+    }
+
+    .subtitle {
+        font-size: 1rem;
+    }
+}
+
+/* Smallest Screens (400px and below) */
+@media (max-width: 400px) {
+    .navbar-brand {
+        font-size: 20px;
+    }
+
+    .glitch {
+        font-size: 1.5rem;
+    }
+
+    .nav-link {
+        font-size: 0.75rem;
+    }
+
+    .carousel .carousel-item img {
+        height: 200px;
+    }
+}
+/* ================= RESPONSIVE FIX FOR COMP PAGE ================= */
+
+/* Fix card sizing so they don't overflow */
+#consoles .card,
+#games .card,
+#accessories .card {
+    height: auto;
+    width: 100%;
+}
+
+/* Ensure images scale properly */
+#consoles img,
+#games img,
+#accessories img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* -------------------- BREAKPOINTS -------------------- */
+
+/* Tablets */
+@media (max-width: 992px) {
+    .card-title {
+        font-size: 1.1rem;
+    }
+
+    .lead {
+        font-size: 1rem;
+    }
+
+    .progress {
+        height: 12px;
+    }
+}
+
+/* Mobile (Main Fix Area) */
+@media (max-width: 768px) {
+
+    /* Cards full width and center */
+    .col-md-4 {
+        width: 100%;
+        margin-bottom: 25px;
+    }
+
+    .section-title,
+    .glitch {
+        font-size: 1.8rem;
+        text-align: center;
+    }
+
+    /* Buttons align center */
+    .btn-lg {
+        display: block;
+        margin: 10px auto;
+        width: 90%;
+    }
+
+    /* Progress bars spacing */
+    .mb-3 h5 {
+        font-size: 1rem;
+        text-align: center;
+    }
+}
+
+/* Small Phones */
+@media (max-width: 576px) {
+
+    .footer {
+        text-align: center;
+    }
+
+    .footer-container {
+        display: block;
+        padding: 10px;
+    }
+
+    .footer-box {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .footer-text {
+        font-size: 0.9rem;
+    }
+
+    .footer-links li a {
+        font-size: 0.9rem;
+    }
+
+    .footer-icons i {
+        font-size: 22px;
+        margin: 8px;
+    }
+}
+
+/* Ultra small devices */
+@media (max-width: 400px) {
+    .glitch {
+        font-size: 1.4rem !important;
+    }
+  }
+  
